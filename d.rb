@@ -3,12 +3,12 @@
 class D < Formula
     desc "X toolkit"
     homepage "https://github.com/dezhaoli/d"
-    version "v4.1.8"
+    version "v4.1.9"
 
-    url "https://github.com/dezhaoli/d/archive/v4.1.8.tar.gz"
+    url "https://github.com/dezhaoli/d/archive/v4.1.9.tar.gz"
 
     if OS.mac?
-      sha256 "5c6426d528b1b60229e5689d493cd0b37a881103898e0b7301625e730e4cbcef"
+      sha256 "b9c929bc29755228c84e7baa54f68530e23bdb61fc39582660ebc3272f161ffd"
     end
 
 
