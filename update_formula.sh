@@ -154,7 +154,6 @@ elif [ "${CLI_NAME}" = "d" ]; then
       bin.install \"gcloud_form_file.py\" => \"gcloud_form_file.py\"
       bin.install \"gcloud_openapi.py\" => \"gcloud_openapi.py\"
 
-      bin.install \"get-chrome-cookies-win.py\" => \"get-chrome-cookies-win.py\"
       bin.install \"get-chrome-cookies.py\" => \"get-chrome-cookies.py\"
 
       bin.install \"xbkapi\" => \"xbkapi\"

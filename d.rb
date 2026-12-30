@@ -3,12 +3,12 @@
 class D < Formula
     desc "X toolkit"
     homepage "https://github.com/dezhaoli/d"
-    version "v4.1.9"
+    version "v4.1.10"
 
-    url "https://github.com/dezhaoli/d/archive/v4.1.9.tar.gz"
+    url "https://github.com/dezhaoli/d/archive/v4.1.10.tar.gz"
 
     if OS.mac?
-      sha256 "b9c929bc29755228c84e7baa54f68530e23bdb61fc39582660ebc3272f161ffd"
+      sha256 "02fb40e56d570f7c7d117a4f7a70f1fca21c6bb93f4afe8f02ddb4e5aa931972"
     end
 
 
@@ -25,7 +25,6 @@ class D < Formula
       bin.install "gcloud_form_file.py" => "gcloud_form_file.py"
       bin.install "gcloud_openapi.py" => "gcloud_openapi.py"
 
-      bin.install "get-chrome-cookies-win.py" => "get-chrome-cookies-win.py"
       bin.install "get-chrome-cookies.py" => "get-chrome-cookies.py"
 
       bin.install "xbkapi" => "xbkapi"
